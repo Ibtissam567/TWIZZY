@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="accueil.png" alt="MAIA — équipe Twizy" width="80%">
-
 # 🚗 MAIA — Reconnaissance de panneaux routiers pour la Twizy
 
 **Logiciel Java de reconnaissance de la signalisation routière, sur image, vidéo ou webcam, avec trois moteurs au choix : CNN Keras exporté en ONNX, CNN DeepLearning4J ou application Python YOLOv8 + CNN.**
